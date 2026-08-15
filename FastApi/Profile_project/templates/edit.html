@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit User</title>
+</head>
+<body>
+
+<h2>Edit User</h2>
+
+<form action="/update/{{ user.id }}" method="post">
+
+    <label>Name</label><br>
+    <input type="text" name="name" value="{{ user.name }}"><br><br>
+
+    <label>Age</label><br>
+    <input type="number" name="age" value="{{ user.age }}"><br><br>
+
+    <label>Email</label><br>
+    <input type="email" name="email" value="{{ user.email }}"><br><br>
+
+    <label>Phone</label><br>
+    <input type="text" name="phone" value="{{ user.phone }}"><br><br>
+
+    <label>City</label><br>
+    <input type="text" name="city" value="{{ user.city }}"><br><br>
+
+    <label>Skills</label><br>
+    <input type="text" name="skills" value="{{ user.skills }}"><br><br>
+
+    <button type="submit">Update</button>
+
+</form>
+
+</body>
+</html>

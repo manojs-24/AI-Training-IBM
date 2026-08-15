@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Users</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Registered Users</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+            <th>ID</th><th>Name</th><th>Age</th><th>Email</th>
+            <th>Phone</th><th>City</th><th>Skills</th><th>Actions</th>
+        </tr>
+        {% for user in users %}
+        <tr>
+            <td>{{ user.id }}</td>
+            <td>{{ user.name }}</td>
+            <td>{{ user.age }}</td>
+            <td>{{ user.email }}</td>
+            <td>{{ user.phone }}</td>
+            <td>{{ user.city }}</td>
+            <td>{{ user.skills }}</td>
+            <td>
+                <a href="/edit/{{ user.id }}">Edit</a> |
+                <a href="/delete/{{ user.id }}">Delete</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

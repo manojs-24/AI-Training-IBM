@@ -1,0 +1,21 @@
+python -m venv venv
+
+.\venv\Scripts\Activate
+
+pip install fastapi
+
+pip install uvicorn
+
+pip install sqlalchemy
+
+pip install pydantic
+
+pip install streamlit
+
+pip install requests
+
+pip freeze > requirements.txt
+
+run:
+
+uvicorn main:app --reload
